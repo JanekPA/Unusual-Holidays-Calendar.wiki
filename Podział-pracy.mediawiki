@@ -34,6 +34,10 @@
   b. lokalizacja
   c. zainteresowania (lista rozwijalna)
 9. Możliwość dodania święta(formularz)
+  a. data
+  b. nazwa święta
+  c. opis święta
+  d. w jakim kraju występuje lub czy jest ogólnoświatowe
 10. Baza danych
   a. nazwy świąt
   b. informacje o danym dniu(ciekawostki)
