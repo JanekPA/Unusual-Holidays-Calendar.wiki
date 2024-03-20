@@ -9,6 +9,7 @@
   c. ustawienia
   d. pomoc
 3. Ekran kalendarza
+  a. szkielet 
 4. Ekran Planera
   a. opcja wprowadzenia własnych zadań na dany dzień
   b. zapis zadań do kalendarza w odpowiednim miejscu
@@ -43,6 +44,9 @@
   b. informacje o danym dniu(ciekawostki)
   c. użytkownicy
 11. Powiadomienia
+  a. możliwość wł/wył powiadomień
+  b. wybór godzin w jakich powiadomienia mogą się pojawiać
+  c. przekierowanie do ekranu strony dnia po kliknięciu w powiadomienie
 12. Ustawienia
   a. motyw
   b. ocena aplikacji
